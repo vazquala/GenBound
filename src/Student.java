@@ -13,7 +13,7 @@ public class Student implements HasId {
 
     /**
      *
-     * @param id id of the student
+     * @param id   id of the student
      * @param name full name of the student
      */
 
@@ -31,17 +31,4 @@ public class Student implements HasId {
         return name;
     }
 
-    @Override
-    public boolean equals(Object obj) {
-        if (obj == this) return true;
-        if (obj == null || obj.getClass() != this.getClass()) return false;
-        var that = (Student) obj;
-        return  this.id == that.id &&
-                Objects.equals(this.name, that.name);
-    }
-
-    @Override
-    public int hashCode() {
-        return Objects.hash(id, name);
-    }
 }
